@@ -1,14 +1,9 @@
-class Solution(object):
-    def groupAnagrams(self, strs):
-        """
-        :type strs: List[str]
-        :rtype: List[List[str]]
-        """
-        anagrams = defaultdict(list)
-        for word in strs:
-            freq = [0]*26
-            for letter in word:
-                freq[ord(letter)-ord('a')]+=1
-            anagrams[tuple(freq)].append(word)
-        return list(anagrams.values())
-        
+class Solution:
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
+        group = defaultdict(list)
+        for s in strs:
+            count = [0]*26
+            for c in s :
+                count[ord(c)-ord("a")]+=1
+            group[tuple(count)].append(s)
+        return list(group.values())
