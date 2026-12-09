@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Farooq-S19/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Farooq-S19/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Farooq-S19/Leetcode/tree/master/0152-maximum-product-subarray) |
+| [0647-palindromic-substrings](https://github.com/Farooq-S19/Leetcode/tree/master/0647-palindromic-substrings) |
 ## Hash Table
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Farooq-S19/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Farooq-S19/Leetcode/tree/master/0015-3sum) |
 | [0287-find-the-duplicate-number](https://github.com/Farooq-S19/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0647-palindromic-substrings](https://github.com/Farooq-S19/Leetcode/tree/master/0647-palindromic-substrings) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Farooq-S19/Leetcode/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Farooq-S19/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Farooq-S19/Leetcode/tree/master/0242-valid-anagram) |
+| [0647-palindromic-substrings](https://github.com/Farooq-S19/Leetcode/tree/master/0647-palindromic-substrings) |
 ## Sorting
 |  |
 | ------- |
