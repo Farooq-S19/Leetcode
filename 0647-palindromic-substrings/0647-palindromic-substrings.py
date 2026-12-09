@@ -1,11 +1,22 @@
-class Solution:
-    def countSubstrings(self, s: str) -> int:
-        numP = set()
+class Solution(object):
+    def countSubstrings(self, s):
+        """
+        :type s: str
+        :rtype: int
+        """
+        count =0
         for i in range(len(s)):
-            l,r=i,i
-            while r<len(s):
-                strs = s[l:r+1]
-                if strs == strs[::-1]:
-                    numP.add((l,r))
+            #for odd len
+            l,r = i,i
+            while l>=0 and r<len(s) and s[l]==s[r]:
+                count+=1
+                l-=1
                 r+=1
-        return len(numP)
+            
+            #for even
+            l,r = i,i+1
+            while l>=0 and r<len(s) and s[l]==s[r]:
+                count+=1
+                l-=1
+                r+=1
+        return count 
