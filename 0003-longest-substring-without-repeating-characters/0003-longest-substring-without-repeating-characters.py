@@ -1,19 +1,13 @@
-class Solution(object):
-    def lengthOfLongestSubstring(self, s):
-        """
-        :type s: str
-        :rtype: int
-        """
-        output = -1
-        count = {}
-        l = 0
-        if s == "":
-            return 0
-        for i in range(len(s)):
-            count[s[i]] = count.get(s[i],0)+1
-            while count[s[i]]>1:
-                count[s[l]]-=1
+class Solution:
+    def lengthOfLongestSubstring(self, s: str) -> int:
+        l =0
+        leng =0
+        n =len(s)
+        sett = set()
+        for r in range(n):
+            while s[r] in sett:
+                sett.remove(s[l])
                 l+=1
-            curLen = i-l+1
-            output = max(curLen,output)
-        return output
+            leng =max(leng,(r-l+1))
+            sett.add(s[r])
+        return leng
