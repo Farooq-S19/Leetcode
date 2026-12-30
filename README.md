@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Farooq-S19/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Farooq-S19/Leetcode/tree/master/0137-single-number-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Farooq-S19/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [1486-xor-operation-in-an-array](https://github.com/Farooq-S19/Leetcode/tree/master/1486-xor-operation-in-an-array) |
 ## Greedy
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Farooq-S19/Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Farooq-S19/Leetcode/tree/master/0189-rotate-array) |
+| [1486-xor-operation-in-an-array](https://github.com/Farooq-S19/Leetcode/tree/master/1486-xor-operation-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
