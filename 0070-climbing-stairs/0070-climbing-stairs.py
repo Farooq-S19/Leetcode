@@ -1,12 +1,14 @@
-class Solution:
-    def climbStairs(self, n: int) -> int:
-        dp = [-1]*(n+1)
-
-        def slove(n: int)-> int:
-            if n<=2:
-                return n
-            if dp[n]!=-1:
-                return dp[n]
-            dp[n] = slove(n-1)+ slove(n-2)
-            return dp[n]
-        return slove(n)
+class Solution(object):
+    def climbStairs(self, n):
+        """
+        :type n: int
+        :rtype: int
+        """
+        #tabluation :
+        step1 = 1
+        step2 = 2
+        if n<=2:
+            return n
+        for i in range(4,n+1):
+            step1,step2 = step2,step1+step2
+        return step1+step2
