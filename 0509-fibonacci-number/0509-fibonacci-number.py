@@ -1,14 +1,9 @@
 class Solution:
     def fib(self, n: int) -> int:
         dp = [0] * (n + 1)
-
-        def Fibo(k):
-            if k < 2:
-                return k
-            if dp[k] != 0:
-                return dp[k]
-
-            dp[k] = Fibo(k - 1) + Fibo(k - 2)
-            return dp[k]
-
-        return Fibo(n)
+        if n <2:
+            return n
+        dp[1] = 1
+        for i in range(2,n+1):
+            dp[i] = dp[i-1]+dp[i-2]
+        return dp[n]
