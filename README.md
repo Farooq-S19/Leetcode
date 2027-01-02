@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/Farooq-S19/Leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Farooq-S19/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Farooq-S19/Leetcode/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/Farooq-S19/Leetcode/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/Farooq-S19/Leetcode/tree/master/0647-palindromic-substrings) |
 ## Hash Table
 |  |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Farooq-S19/Leetcode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/Farooq-S19/Leetcode/tree/master/0189-rotate-array) |
+| [0509-fibonacci-number](https://github.com/Farooq-S19/Leetcode/tree/master/0509-fibonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/Farooq-S19/Leetcode/tree/master/1486-xor-operation-in-an-array) |
 ## Prefix Sum
 |  |
@@ -168,4 +170,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Farooq-S19/Leetcode/tree/master/0056-merge-intervals) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Farooq-S19/Leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Farooq-S19/Leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
